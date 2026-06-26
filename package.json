@@ -1,0 +1,16 @@
+{
+  "name": "guardrun-rules",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Evaluate regex and length guardrails against JSONL sample outputs.",
+  "author": "motochgi",
+  "license": "MIT",
+  "bin": {
+    "guardrun": "src/cli.ts"
+  },
+  "scripts": {
+    "test": "node --test --experimental-strip-types tests/",
+    "guardrun": "node --experimental-strip-types src/cli.ts"
+  }
+}
